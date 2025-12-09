@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atmosphere | Holographic Mode</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="//unpkg.com/globe.gl"></script>
+
+    <link rel="stylesheet" href="ui.css">
+</head>
+
+<body>
+
+    <div id="globeViz"></div>
+
+    <div class="ui-overlay">
+        <input type="text" id="city-input" placeholder="Enter City (e.g. Mumbai)" spellcheck="false">
+        <button id="search-btn"><i class="fa-solid fa-search"></i></button>
+    </div>
+
+    <div class="weather-card" id="weather-card">
+        <div class="location" id="city-name">--</div>
+        <div class="date" id="date">--</div>
+
+        <div class="temp-row">
+            <h1 id="temp">--°</h1>
+            <img id="weather-icon" src="" alt="">
+        </div>
+        <p id="desc" class="desc">--</p>
+
+        <div class="aqi-badge" id="aqi-box">
+            AQI: <span id="aqi-val">--</span> (<span id="aqi-status">--</span>)
+        </div>
+
+        <div class="details">
+            <div class="stat">
+                <p>Humidity</p>
+                <h3 id="humidity">--%</h3>
+            </div>
+            <div class="stat">
+                <p>Wind Speed</p>
+                <h3 id="wind">-- km/h</h3>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
